@@ -35,20 +35,18 @@ Each `#guard` is a worked example. If a rule gives a different answer, the build
 
 ## Progress
 
-**The first five rule files are here. The other finished ones are being rechecked and will follow.**
-
-3,005 of 162,801 sections tried so far (1.8%). 2,647 passed every check.
+3,010 of 162,801 sections tried so far (1.8%). 2,647 passed every check.
 
 | Code | Sections | Passed | With doubts | Not a rule | Gave up | Not started |
 |---|--:|--:|--:|--:|--:|--:|
 | Civil Code | 4,139 | 582 | 8 | 59 | 6 | 3,484 |
-| Vehicle Code | 3,840 | 539 | 10 | 37 | 11 | 3,243 |
+| Vehicle Code | 3,840 | 539 | 11 | 37 | 11 | 3,242 |
 | Labor Code | 2,642 | 458 | 9 | 69 | 10 | 2,096 |
-| Code of Civil Procedure | 3,431 | 451 | 4 | 45 | 8 | 2,923 |
-| Business and Professions Code | 10,526 | 280 | 3 | 47 | 2 | 10,194 |
-| Commercial Code | 672 | 304 | 3 | 17 | 8 | 340 |
+| Code of Civil Procedure | 3,431 | 451 | 5 | 45 | 8 | 2,922 |
+| Commercial Code | 672 | 304 | 3 | 17 | 10 | 338 |
+| Business and Professions Code | 10,526 | 280 | 3 | 47 | 3 | 10,193 |
 | Penal Code | 5,769 | 33 | 1 |  | 1 | 5,734 |
-| **All** | **162,801** | **2,647** | **38** | **274** | **46** | **159,796** |
+| **All** | **162,801** | **2,647** | **40** | **274** | **49** | **159,791** |
 
 The other 23 codes haven't been started. They are counted in the last row.
 
@@ -64,8 +62,8 @@ The other 23 codes haven't been started. They are counted in the last row.
 1. The official text, the act it comes from, and the date that wording took effect. `P01`, `P02`… number its
    paragraphs, so each part of the rule can point to the words it comes from.
 2. Doubts, choices made where the text is open, and points a checker marked as unclear. Not every file has these.
-3. The facts the rule asks for, then the rule.
-4. Known answers: 41,279 across all the finished rules. They were worked out from the law and the list of facts, mostly before anyone
+3. The facts the rule asks for, then the rule. Where a note says "the header", it means this list of facts.
+4. Known answers: 41,323 across all files. They were worked out from the law and the list of facts, mostly before anyone
    compared them with the rule. A few were added by later checks.
 
 ## What these rules don't do yet

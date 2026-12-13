@@ -9,7 +9,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: No shortcuts
         run: |
-          if grep -rnE '\b(sorry|admit|native_decide)\b|^\s*axiom\b' CaliforniaLaw --include='*.lean' | grep -vE '^[^:]+:[0-9]+:\s*(--|/-|- )'; then exit 1; fi
+          if grep -rnE '\b(sorry|native_decide)\b|\bby\s+admit\b|^\s*(axiom|admit)\b' CaliforniaLaw --include='*.lean'; then exit 1; fi
       - uses: leanprover/lean-action@v1
         with:
           use-mathlib-cache: false
