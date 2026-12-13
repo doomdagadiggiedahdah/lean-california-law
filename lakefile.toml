@@ -1,0 +1,7 @@
+name = "lean-california-law"
+version = "0.1.0"
+defaultTargets = ["CaliforniaLaw"]
+
+[[lean_lib]]
+name = "CaliforniaLaw"
+globs = ["CaliforniaLaw.+"]
